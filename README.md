@@ -1,6 +1,6 @@
 # Git Save
 
-Git plugin script to diff, commit and push origin master all in one command.
+Git plugin script to diff, commit and push all in one command.
 
 ### Prerequisites
 
@@ -17,7 +17,10 @@ and run the command `git save`. This will run the following git commands in orde
 `git status`
 `git diff HEAD`
 `git commit -a`
-`git push origin master`
+`git push <remote> <branches>` for each chosen remote
+
+After committing it lists the repository's remotes, then its local branches, and asks which
+to push (press Enter for all; give numbers or names, or `none` to skip pushing).
 
 
 ## Authors
